@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Каталог автомобилей</string>
+
+    <!-- Кнопки брендов -->
+    <string name="brand_toyota">Lambo</string>
+    <string name="brand_bmw">BMW</string>
+    <string name="brand_mercedes">Mercedes</string>
+    <string name="brand_audi">Audi</string>
+
+    <!-- Подсказка -->
+    <string name="hint_choose_brand">Выберите бренд, чтобы увидеть характеристики</string>
+
+    <!-- Заголовки -->
+    <string name="title_catalog">Каталог автомобилей</string>
+    <string name="title_placeholder">—</string>
+
+    <!-- Характеристики -->
+    <string name="specs_toyota">Страна: Италия\nГод основания: 1963\nДвигатель: 6.5 л, V12\nМощность: 770 л.с.\nПривод: Полный\nОсобенности: Футуристичный дизайн и невероятная мощность.</string>
+    <string name="specs_bmw">Страна: Германия\nГод основания: 1916\nДвигатель: 3.0 л, TwinPower Turbo\nМощность: 374 л.с.\nПривод: Задний/Полный\nОсобенности: Эталон спортивного характера и идеальная развесовка.</string>
+    <string name="specs_mercedes">Страна: Германия\nГод основания: 1926\nДвигатель: 2.0 л, турбо\nМощность: 258 л.с.\nПривод: Задний/Полный\nОсобенности: Максимальный уровень комфорта и передовые технологии.</string>
+    <string name="specs_audi">Страна: Германия\nГод основания: 1909\nДвигатель: 3.0 л, TFSI\nМощность: 340 л.с.\nПривод: Полный (quattro)\nОсобенности: Инновационный дизайн и фирменный полный привод.</string>
+
+    <!-- contentDescription -->
+    <string name="cd_info">Информация об авторе</string>
+    <string name="cd_brand_logo">Логотип бренда</string>
+    <string name="cd_avatar">Фото автора</string>
+    <string name="cd_back">Назад</string>
+
+    <!-- Экран автора -->
+    <string name="author_title">Об авторе</string>
+    <string name="author_info">Индивидуальный проект на тему "Каталог автомобилей/техники" по дисциплине "МДК.01.03. Разработка мобильных приложений". Проект подготовил студент Потапова Ксения Дмитриевна группы 406ИС-23. Руководитель проекта Кусков Фёдор Витальевич.</string>
+    <string name="btn_back">Назад</string>
+</resources>

@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp" android:height="60dp"
+    android:viewportWidth="160" android:viewportHeight="60">
+    <path android:strokeColor="@color/audi_dark" android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M20,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <path android:strokeColor="@color/audi_dark" android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M52,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <path android:strokeColor="@color/audi_dark" android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M84,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+    <path android:strokeColor="@color/audi_dark" android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M116,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0" />
+</vector>

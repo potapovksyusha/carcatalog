@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+    <path android:strokeColor="@color/mercedes_silver" android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M60,10 a50,50 0 1,0 0,100 a50,50 0 1,0 0,-100z" />
+    <path android:fillColor="@color/mercedes_silver"
+        android:pathData="M58,60 L58,15 L62,15 L62,60 Z" />
+    <path android:fillColor="@color/mercedes_silver"
+        android:pathData="M60,60 L25,82 L23,79 L58,57 Z" />
+    <path android:fillColor="@color/mercedes_silver"
+        android:pathData="M60,60 L95,82 L97,79 L62,57 Z" />
+</vector>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Стиль кнопки бренда (общий) -->
+    <style name="Widget.BrandButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">2dp</item> <!-- Уменьшили отступы -->
+        <item name="android:textColor">@color/deep_blue</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">10sp</item> <!-- Уменьшили шрифт, чтобы MERCEDES влез -->
+        <item name="android:maxLines">1</item> <!-- Строго одна строка -->
+        <item name="android:gravity">center</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:background">@drawable/bg_central_neutral</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingLeft">0dp</item> <!-- Убрали внутренние отступы, чтобы текст не сжимался -->
+        <item name="android:paddingRight">0dp</item>
+    </style>
+
+    <!-- Заголовок центрального блока -->
+    <style name="TextAppearance.CatalogTitle" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/deep_blue</item>
+    </style>
+
+    <!-- Текст характеристик -->
+    <style name="TextAppearance.Specs" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/deep_blue</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <!-- Кнопка "Назад" -->
+    <style name="Widget.BackButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingLeft">40dp</item>
+        <item name="android:paddingRight">40dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textColor">@color/ice_blue</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:background">@drawable/btn_back</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+</resources>

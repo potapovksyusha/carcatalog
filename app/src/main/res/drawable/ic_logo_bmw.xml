@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+    <path android:fillColor="@color/bmw_blue"
+        android:pathData="M60,10 a50,50 0 1,0 0,100 a50,50 0 1,0 0,-100z" />
+    <path android:fillColor="@color/white"
+        android:pathData="M60,60 L60,10 A50,50 0 0,1 110,60 Z" />
+    <path android:fillColor="@color/white"
+        android:pathData="M60,60 L60,110 A50,50 0 0,1 10,60 Z" />
+    <path android:fillColor="@color/black"
+        android:pathData="M60,30 a30,30 0 1,0 0,60 a30,30 0 1,0 0,-60z" />
+    <path android:fillColor="@color/white"
+        android:pathData="M60,60 L60,30 A30,30 0 0,1 90,60 Z" />
+    <path android:fillColor="@color/white"
+        android:pathData="M60,60 L60,90 A30,30 0 0,1 30,60 Z" />
+</vector>

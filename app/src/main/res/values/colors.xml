@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_blue">#171F29</color>       <!-- фон, StatusBar по умолчанию -->
+    <color name="academic_red">#CA0F3E</color>    <!-- акцент -->
+    <color name="ice_blue">#D3E0E4</color>        <!-- ледяной -->
+    <color name="light_gray">#EDEBF2</color>      <!-- светло-серый -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Цвета брендов (для Shape и StatusBar) -->
+    <color name="toyota_red">#B6A272</color>
+    <color name="bmw_blue">#1C69D4</color>
+    <color name="mercedes_silver">#6E6E6E</color>
+    <color name="audi_dark">#BB0A30</color>
+</resources>
